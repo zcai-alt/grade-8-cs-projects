@@ -5,6 +5,9 @@
     font-family: "Google Sans", sans-serif;
     margin: 0;
     padding: 0;
+}
+
+body {
     background-color: var(--background-color);
 }
 
@@ -19,13 +22,7 @@ a {
     text-decoration: none;
 }
 
-ul {
-    list-style: none;
-    background-color: var(--primary-color);
-}
-
 .navbar {
-    color: var(--primary-color);
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -38,7 +35,6 @@ ul {
 .navbar > a > h2 {
     font-size: 25px;
     color: var(--primary-text-color);
-    background-color: var(--primary-color);
     transition: color 0.3s ease;
 }
 
@@ -58,13 +54,15 @@ ul {
     min-width: 50px;
     padding: 5px;
     color: var(--primary-text-color);
-    transition: color 0.3s ease;
-    border-radius: 0.5rem;
     background-color: var(--primary-color);
+    transition: color 0.3s ease;
+    transition: transform 0.3s ease;
+    border-radius: 0.5rem;
 }
 
 .project-menu-item:hover {
     color: var(--secondary-color);
+    transform: scale(1.05)
 }
 
 .hero {
@@ -79,4 +77,52 @@ ul {
     flex-direction: column;
     text-align: center;
     gap: 10px;
+}
+
+.gallery {
+    margin: 50px;
+}
+
+.gallery-header {
+    margin: 10px 0px;
+}
+
+.gallery-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+}
+
+.gallery-card {
+    flex: 1 1;
+    min-width: 100px;
+    min-height: 200px;
+    max-width: 200px;
+    max-height: 300px;
+    border: 2px solid darkgray;
+    padding: 10px;
+    border-radius: 1rem;
+    background-color: white;
+    opacity: 0.75;
+    transition: opacity 0.3s ease;
+    transition: transform 0.3s ease;
+}
+
+.gallery-card:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+.gallery-card-img {
+    background-color: lightgrey;
+    border-radius: 0.5rem;
+    width: 100%;
+    height: 50%;
+    object-fit: fill;
+    display: block;
+}
+
+.gallery-card-text {
+    text-align: center;
+    background-color: white;
 }
