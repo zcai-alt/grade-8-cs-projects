@@ -1,0 +1,82 @@
+/* Import Google Sans font*/
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap');
+
+* {
+    font-family: "Google Sans", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-color);
+}
+
+:root {
+    --primary-text-color: white;
+    --primary-color: #151C4B;
+    --secondary-color: #13C4EC;
+    --background-color: #EAEEF5;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    background-color: var(--primary-color);
+}
+
+.navbar {
+    color: var(--primary-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 20px;
+    background-color: var(--primary-color);
+    min-height: 70px;
+    z-index: 1;
+}
+
+.navbar > a > h2 {
+    font-size: 25px;
+    color: var(--primary-text-color);
+    background-color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+.navbar > a > h2:hover {
+    color: var(--secondary-color);
+}
+
+.project-menu {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+    font-size: 20px;
+}
+
+.project-menu-item {
+    min-height: 30px;
+    min-width: 50px;
+    padding: 5px;
+    color: var(--primary-text-color);
+    transition: color 0.3s ease;
+    border-radius: 0.5rem;
+    background-color: var(--primary-color);
+}
+
+.project-menu-item:hover {
+    color: var(--secondary-color);
+}
+
+.hero {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+}
