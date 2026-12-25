@@ -138,3 +138,22 @@ footer {
     text-align: center;
     background-color: white;
 }
+
+.about {
+    margin: 50px;
+}
+
+.about-header {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px 0px;
+}
+
+.about-header > h2 {
+    font-size: 30px;
+}
+
+.about-header > p {
+    font-size: 20px;
+}
