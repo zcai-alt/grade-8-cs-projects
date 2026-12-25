@@ -157,3 +157,20 @@ footer {
 .about p {
     font-size: 20px;
 }
+
+@media (max-width: 600px) {
+
+    .hero {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero img {
+        width: 175px;
+    }
+
+    .project-menu {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
