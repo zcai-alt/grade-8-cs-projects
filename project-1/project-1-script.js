@@ -1,6 +1,6 @@
 const container = document.getElementsByClassName("gallery-content")[0];
 
-projects1.forEach((project) => {
+projectsInfo.forEach((project) => {
   const card = document.createElement("a");
   card.classList.add("gallery-card");
   card.href = project.link;
