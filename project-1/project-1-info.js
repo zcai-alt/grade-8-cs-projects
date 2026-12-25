@@ -1,13 +1,13 @@
 const projectsInfo = [
   {
     name: "Teacher",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY_gwDATB4VMsjooznZVMqla4sxeMF4pm03qGKb6vDxg&s",
+    image: "https://openmoji.org/data/black/svg/1F310.svg",
     description: "An about me page about my hobbies and aspirations.",
-    link: "/project-1/project-pages/teacher.html"
+    link: "./project-pages/teacher.html"
   },
   {
     name: "Student 1",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLjzay8rfT9MwXIAw3nivR1NNV1eeqjPACf4Xgw3bJow&s=10",
+    image: "https://openmoji.org/data/black/svg/1F310.svg",
     description: "A travel destinations page about Denmark, Australia, and Jamaica.",
     link: "https://www.youtube.com/"
   },
