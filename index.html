@@ -1,53 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>8th Grade CS Projects</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <header>
-        <nav class="navbar">
-            <a href="index.html">
-                <h2 class="site-name">8th Grade CS Projects</h2>
-            </a>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>8th Grade CS Projects</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <nav class="navbar">
+                <a href="index.html">
+                    <h2 class="site-name">Web Design Gallery</h2>
+                </a>
 
-            <a href="about.html">
-                <h2 class="about-link">About</h2>
-            </a>
-        </nav>
+                <div class="dropdown">
+                    <button class="dropdown-btn">Projects</button>
+                    <ol class="dropdown-menu">
+                        <li>
+                            <a href="project-1/project-1.html">Project 1</a>
+                        </li>
+                        <li>
+                            <a href="coming-soon.html">Project 2</a>
+                        </li>
+                        <li>
+                            <a href="coming-soon.html">Project 3</a>
+                        </li>
+                    </ol>
+                </div>
+            </nav>
 
-    </header>
+        </header>
 
-    <main>
-        <section class="hero">
+        <main>
+            <section class="hero">
 
-            <img 
-                src="https://openmoji.org/data/color/svg/1F310.svg"
-                width=300
-                alt="Icon of the globe"
-            >
+                <img 
+                    src="https://openmoji.org/data/color/svg/1F310.svg"
+                    width=300
+                    alt="Icon of the globe"
+                >
 
-            <div class="hero-text">
+                <div class="hero-text">
 
-                <h2>Web Design Gallery</h2>
-                <p>A showcase of the digital works made by 8th graders at The Kew-Forest School.</p>
+                    <h2>Web Design Gallery</h2>
+                    <p>A showcase of the digital works made by 8th graders at The Kew-Forest School.</p>
 
-                <div class="project-menu">
-                    <a href="project-1/project-1.html" class="project-menu-item">Project 1</a>
-                    <a href="coming-soon.html" class="project-menu-item">Project 2</a>
-                    <a href="coming-soon.html" class="project-menu-item">Project 3</a>
                 </div>
 
-            </div>
+            </section>
 
-        </section>
+        </main>
 
-    </main>
+        <footer>
+            <p>Made with 💙 in NYC | <a href="about.html">About</a> </p>
+        </footer>
 
-    <footer>
-        Made with 💙 in NYC
-    </footer>
-</body>
+        <script src="navbar.js"></script>
+    </body>
 </html>
